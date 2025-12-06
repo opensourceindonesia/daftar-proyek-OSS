@@ -91,5 +91,6 @@ Berikut adalah proyek OSS yang dikerjakan oleh WNI sebagai hobi, kegiatan sampin
 
 * [github.com/mufti1/json-to-swagger](https://github.com/mufti1/json-to-swagger): Tools dan [website](https://json-to-swagger.netlify.com/) untuk parsing JSON schema ke Swagger YAML schema.
 
-* [github.com/penggguna/QuranJSON](https://github.com/penggguna/QuranJSON): Simplified Perfect Complete Quran JSON (Indonesia Translation, Tafsir, and Audio) with API 
+* [github.com/penggguna/QuranJSON](https://github.com/penggguna/QuranJSON): Simplified Perfect Complete Quran JSON (Indonesia Translation, Tafsir, and Audio) with API.
 
+* [https://github.com/samsonasik/ArrayLookup](https://github.com/samsonasik/ArrayLookup): A fast lookup PHP library that help you verify and search array and Traversable data. 
