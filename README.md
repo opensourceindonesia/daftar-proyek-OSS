@@ -51,6 +51,8 @@ Berikut adalah proyek OSS yang dikerjakan oleh WNI sebagai hobi, kegiatan sampin
 
 * [github.com/rahmanfadhil/cotton](https://github.com/rahmanfadhil/cotton): SQL database toolkit for Deno.
 
+* [github.com/soden46/siger-llm](https://github.com/soden46/siger-llm): Experimental general-purpose SIGER LLM built from scratch with an SSM-based architecture, LoRA fine-tuning, evaluation and optimization pipelines, with Lampung Dialek O as an early low-resource language test case.
+
 * [github.com/tvalentius/Indonesia-topojson](https://github.com/tvalentius/Indonesia-topojson): Data TopoJSON Indonesia dengan tingkat akurasi kota-kabupaten.
 
 * [github.com/ariaghora/noe](https://github.com/ariaghora/noe): Framework jaringan saraf tiruan untuk bahasa pemrograman (object) pascal.
