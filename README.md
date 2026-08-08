@@ -41,6 +41,8 @@ Berikut adalah proyek OSS yang dikerjakan oleh komunitas/pegiat/yayasan
 
 * [https://github.com/GeniXCMS/GeniXCMS](https://github.com/GeniXCMS/GeniXCMS): Simple and Lightweight Content Management System Framework using PHP & MySQL. 
 
+* [https://github.com/NAEOS-foundation/naeos](https://github.com/NAEOS-foundation/naeos): Declarative platform engineering system — mengubah spesifikasi (NEIR) menjadi struktur proyek multi-language yang tervalidasi. Ditulis dalam Go, dengan enterprise auth (OAuth2/OIDC, SSO, RBAC), LSP server, plugin ecosystem, dan TUI dashboard. Rilis v3.0.0 dengan cakupan tes 86.9%.
+
 * [https://github.com/OpenSID/OpenSID](https://github.com/OpenSID/OpenSID): Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas peduli SID
 
 * [https://github.com/papuaopensource/kamus-bahasa-moy-website](https://github.com/papuaopensource/kamus-bahasa-moy-website): Kamus Bahasa Moy adalah Website yang dikembangkan untuk membantu melestarikan dan mempromosikan bahasa Moy dari Jayapura, Papua. Kode sumber Proyek ini dapat Anda gunakan untuk membuat website kamus untuk bahasa daerah lainnya di Indonesia atau di seluruh dunia.
