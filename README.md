@@ -93,3 +93,4 @@ Berikut adalah proyek OSS yang dikerjakan oleh WNI sebagai hobi, kegiatan sampin
 
 * [github.com/penggguna/QuranJSON](https://github.com/penggguna/QuranJSON): Simplified Perfect Complete Quran JSON (Indonesia Translation, Tafsir, and Audio) with API 
 
+* [github.com/isyanpcr/LokaRPG](https://github.com/isyanpcr/LokaRPG): Penerjemah otomatis game RPG Maker MV Inggris ke Bahasa Indonesia (EN -> ID) berbasis Python dengan perlindungan escape-code, layout engine 4-baris pixel-aware, post-editing Bahasa Indonesia, serta FastAPI Web UI lokal dan CLI.
